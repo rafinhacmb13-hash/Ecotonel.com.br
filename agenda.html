@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#101510" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link href="assets/brand/icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="styles.css" rel="stylesheet"/>
+<title>Agenda | EcoTonel</title>
+<meta content="Escolha uma data disponível e solicite pré-reserva para retirada de micro entulho." name="description"/>
+<meta content="Agenda | EcoTonel" property="og:title"/>
+<meta content="Escolha uma data disponível e solicite pré-reserva para retirada de micro entulho." property="og:description"/>
+<meta content="assets/brand/marca-principal.png" property="og:image"/>
+</head>
+<body class="agenda-page">
+<header class="topbar">
+  <div class="container nav">
+    <a aria-label="EcoTonel - Página inicial" class="brand" href="index.html">
+      <img alt="EcoTonel - Remoção ágil, descarte consciente" class="brand-logo" src="assets/brand/logo-ecotonel.svg"/>
+    </a>
+    <button aria-expanded="false" aria-label="Abrir menu" class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></button>
+    <nav class="menu" id="siteMenu">
+      <a href="index.html" class="">Início</a>
+<a href="como-funciona.html" class="">Como funciona</a>
+<a href="materiais.html" class="">Materiais</a>
+<a href="calculadora.html" class="">Calculadora</a>
+<a href="agenda.html" class="active">Agenda</a>
+<a href="areas.html" class="">Áreas atendidas</a>
+<a href="faq.html" class="">FAQ</a>
+<a href="contato.html" class="">Contato</a>
+      <a class="btn btn-primary btn-sm" href="agenda.html#reserva">Reservar data</a>
+    </nav>
+  </div>
+</header>
+<main class="page-main agenda-page">
+<section class="page-hero agenda-hero"><div class="container agenda-hero-grid"><div><span class="eyebrow">Agenda online</span><h1>Escolha a data e solicite sua pré-reserva</h1><p>Os cards mostram disponibilidade por dia. Depois do envio, a equipe confirma pelo WhatsApp antes da execução.</p></div><aside class="agenda-summary-card"><img src="assets/brand/simbolo.png" alt="Símbolo EcoTonel"/><div><strong>Tonel de 200L</strong><span>Ideal para pequenas obras, apartamentos, condomínios, lojas e limpezas rápidas.</span></div></aside></div></section>
+<section class="section agenda-section" id="reserva"><div class="container agenda-grid agenda-client-grid"><section class="panel calendar-panel" aria-labelledby="calendarTitle"><div class="panel-heading"><span class="eyebrow">Escolha sua data</span><h2 id="calendarTitle">Calendário</h2><p>Confira dias disponíveis, quantidade reservada e vagas livres em cada card.</p></div><div class="calendar-toolbar"><button class="btn btn-ghost btn-sm" id="prevMonth" type="button">Anterior</button><strong id="monthLabel">Carregando...</strong><button class="btn btn-ghost btn-sm" id="nextMonth" type="button">Próximo</button></div><div class="calendar-legend" aria-label="Legenda do calendário"><span><i class="dot available"></i>Disponível</span><span><i class="dot partial"></i>Parcial</span><span><i class="dot unavailable"></i>Lotado/indisponível</span><span><i class="dot selected"></i>Selecionado</span></div><div class="weekday-grid" aria-hidden="true"><span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span></div><div class="calendar-grid" id="calendarGrid" aria-live="polite"></div><p class="muted small" id="calendarInfo">Carregando disponibilidade...</p></section><section class="panel form-panel" aria-labelledby="formTitle"><div class="panel-heading compact"><span class="eyebrow">Dados rápidos</span><h2 id="formTitle">Solicitar pré-reserva</h2><p>Sem cadastro longo: os detalhes operacionais ficam para confirmação pelo WhatsApp.</p></div><form class="form" id="reserveForm" novalidate><input id="reservationDate" name="reservationDate" type="hidden"/><input id="website" name="website" type="text" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true"/><div class="selected-date" id="selectedDateLabel">Selecione uma data no calendário</div><label>Nome completo*<input id="customerName" name="customerName" type="text" autocomplete="name" placeholder="Ex.: Rafael Wenzel" required/></label><label>WhatsApp*<input id="customerWhatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(47) 99999-9999" required/></label><label>Bairro / cidade*<input id="customerArea" name="area" type="text" autocomplete="address-level2" placeholder="Ex.: Centro, Balneário Camboriú" required/></label><div class="form-row two"><label>Quantidade aproximada*<select id="barrelsQty" name="barrelsQty" required><option value="1">1 tonel</option><option value="2">2 tonéis</option><option value="3">3 tonéis</option><option value="4">4 tonéis</option><option value="5">5 tonéis</option><option value="6">6 ou mais</option></select></label><label>Material principal*<select id="reserveWasteType" name="wasteType" required></select></label></div><label>Observações opcionais<textarea id="reserveNotes" name="notes" rows="3" placeholder="Ex.: prédio com elevador, horário preferencial, acesso pela garagem..."></textarea></label><label class="checkline"><input id="termsCheck" type="checkbox" required/><span>Estou ciente de que tintas, solventes, óleo, amianto, resíduos de saúde e materiais contaminados não são aceitos.</span></label><button class="btn btn-primary btn-full" id="submitBtn" type="submit">Solicitar pré-reserva</button><div class="form-alert" id="reserveAlert" role="status" aria-live="polite"></div><p class="muted small">A pré-reserva fica sujeita à confirmação pelo WhatsApp após validação de material, endereço e disponibilidade.</p></form></section></div></section>
+<section class="section slim agenda-steps"><div class="container steps-grid"><article class="step-card"><span>1</span><h3>Você escolhe a data</h3><p>O calendário mostra cards com status, reservados e vagas livres.</p></article><article class="step-card"><span>2</span><h3>Nós confirmamos</h3><p>A equipe valida endereço, material, acesso e melhor horário pelo WhatsApp.</p></article><article class="step-card"><span>3</span><h3>Retirada organizada</h3><p>Atendimento com tonel de 200L para pequenos volumes de entulho.</p></article></div></section>
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <img alt="EcoTonel" class="footer-logo" src="assets/brand/logo-ecotonel.svg"/>
+      <p class="muted">Retirada de micro entulho em tonéis de 200L para pequenas obras, reformas e limpezas rápidas.</p>
+      <div class="footer-actions">
+        <a class="btn btn-primary btn-sm js-whatsapp-link" href="#">Chamar no WhatsApp</a>
+        <a class="btn btn-ghost btn-sm" href="agenda.html#reserva">Reservar data</a>
+      </div>
+    </div>
+    <div>
+      <h3>Atendimento</h3>
+      <p><strong>Cidade base:</strong> <span data-setting="city">Balneário Camboriú/SC</span></p>
+      <p><strong>WhatsApp:</strong> <span data-setting="whatsappFormatted">(47) 99724-1551</span></p>
+      <p><strong>E-mail:</strong> <span data-setting="email">contato@ecotonel.com.br</span></p>
+      <p><strong>Redes sociais:</strong> <a class="inline-link" href="contato.html#redes">Instagram e WhatsApp</a></p>
+    </div>
+    <div>
+      <h3>Links úteis</h3>
+      <a href="materiais.html">Materiais aceitos</a>
+      <a href="calculadora.html">Calcular estimativa</a>
+      <a href="contato.html">Contato</a>
+      <a href="politica.html">Política de privacidade</a>
+      <a href="termos.html">Termos de uso</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>©<span id="year"></span> EcoTonel. Todos os direitos reservados.</span>
+    <span>Remoção ágil, descarte consciente.</span>
+  </div>
+</footer>
+<a aria-label="Chamar EcoTonel no WhatsApp" class="floating-whats js-whatsapp-link" href="#">WhatsApp</a>
+<script src="app-config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

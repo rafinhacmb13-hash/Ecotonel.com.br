@@ -1,0 +1,17 @@
+EcoTonel - pacote final com agenda em cards
+
+O que foi aplicado:
+- Página agenda.html refeita com cards de datas no lugar do calendário antigo.
+- Textos dentro dos cards ajustados: Disponível, Poucas vagas e Indisponível.
+- Formulário de pré-reserva simplificado para cliente final.
+- Integração mantida com Google Apps Script via app-config.js.
+- script.js ajustado para enviar os campos esperados pelo backend atual.
+- Apps Script em apps-script/Code.gs também foi atualizado para aceitar payload simplificado.
+- Todas as páginas principais foram mantidas: index, como funciona, materiais, calculadora, agenda, áreas, FAQ, política, termos e admin.
+
+Como testar localmente:
+1. Extraia o ZIP.
+2. Abra index.html ou agenda.html no navegador.
+3. Para testar sincronização real, mantenha a URL do Apps Script em app-config.js.
+4. Para publicar no GitHub Pages, envie todos os arquivos da pasta para o repositório.
+5. No Google Apps Script, cole o conteúdo de apps-script/Code.gs e publique uma nova implantação como App da Web.
